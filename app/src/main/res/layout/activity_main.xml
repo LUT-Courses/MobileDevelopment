@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="980dp">
+
+        <EditText
+            android:id="@+id/firstNumEditText"
+            android:layout_width="275dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="248dp"
+            android:ems="10"
+            android:hint="Enter a number"
+            android:inputType="number"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.514"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/secondNumEditText"
+            android:layout_width="274dp"
+            android:layout_height="57dp"
+            android:layout_marginTop="24dp"
+            android:ems="10"
+            android:hint="Enter a number"
+            android:inputType="number"
+            app:layout_constraintBottom_toTopOf="@+id/addBtn"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.51"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/firstNumEditText"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <Button
+            android:id="@+id/addBtn"
+            android:layout_width="140dp"
+            android:layout_height="64dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="32dp"
+            android:text="Add"
+            app:layout_constraintBottom_toTopOf="@+id/multBtn"
+            app:layout_constraintEnd_toStartOf="@+id/minusBtn"
+            app:layout_constraintHorizontal_bias="0.493"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/resultTextView"
+            android:layout_width="218dp"
+            android:layout_height="70dp"
+            android:layout_marginBottom="292dp"
+            android:text="Result"
+            android:textAlignment="center"
+            android:textSize="48sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.497"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <Button
+            android:id="@+id/minusBtn"
+            android:layout_width="140dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="44dp"
+            android:text="Minus"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/secondNumEditText" />
+
+        <Button
+            android:id="@+id/multBtn"
+            android:layout_width="140dp"
+            android:layout_height="64dp"
+            android:layout_marginBottom="36dp"
+            android:text="Multiply"
+            app:layout_constraintBottom_toTopOf="@+id/resultTextView"
+            app:layout_constraintEnd_toStartOf="@+id/divBtn"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <Button
+            android:id="@+id/divBtn"
+            android:layout_width="140dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="44dp"
+            android:text="Divide"
+            app:layout_constraintBottom_toTopOf="@+id/resultTextView"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/minusBtn"
+            app:layout_constraintVertical_bias="0.234" />
+
+        <Button
+            android:id="@+id/secondActivityBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="second activity"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.498"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

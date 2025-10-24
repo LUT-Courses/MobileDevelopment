@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">MobileProject</string>
+    <string name="title_activity_second">SecondActivity</string>
+
+    <string-array name="dogs">
+        <item>Luna</item>
+        <item>Luna</item>
+        <item>Luna</item>
+    </string-array>
+
+    <string-array name="age">
+        <item>Puppy</item>
+        <item>Kid</item>
+        <item>Adult</item>
+    </string-array>
+
+    <string-array name="description">
+        <item>Tiny pup. Follows you around</item>
+        <item>Energic. Loves to play with toys</item>
+        <item>Loves to lay on laps and sleep</item>
+    </string-array>
+</resources>
